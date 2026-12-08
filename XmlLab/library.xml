@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<library name="Кафедральна бібліотека" location="Київ" founded="1990">
+  <book id="1" category="programming" year="2020" language="uk">
+    <author>Кнут Дональд</author>
+    <title>Мистецтво програмування</title>
+    <annotation>Фундаментальна праця з алгоритмів</annotation>
+    <qualification>навчальний посібник</qualification>
+  </book>
+  <book id="2" category="science" year="2019">
+    <author>Таненбаум Ендрю</author>
+    <title>Сучасні операційні системи</title>
+    <annotation>Підручник з ОС</annotation>
+    <qualification>наукове видання</qualification>
+    <pages>800</pages>
+  </book>
+  <book id="3" category="fiction" year="2021" language="uk" pages="320">
+    <author>Шевченко Тарас</author>
+    <title>Кобзар</title>
+    <annotation>Збірка поезій</annotation>
+    <qualification>художня література</qualification>
+  </book>
+  <reader id="1" faculty="ФІОТ" department="Кафедра ОІ">
+    <name>Петренко Олена</name>
+    <position>студент</position>
+  </reader>
+  <reader id="2" faculty="ФІОТ" department="Кафедра ПЗ" position="викладач">
+    <name>Іваненко Петро</name>
+  </reader>
+  <reader id="3" faculty="ФІОТ" department="Кафедра ОІ" position="аспірант">
+    <name>Сидоренко Анна</name>
+  </reader>
+</library>
